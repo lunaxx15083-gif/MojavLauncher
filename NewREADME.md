@@ -16,8 +16,7 @@ It can run almost every version of Minecraft, allowing you to use .jar only inst
 
 <p align="center">
   &nbsp;·&nbsp;
-  
-  <a href="#mojav-opti"><img src="./app_mojo/src/main/assets/MojavOpti.png" align="center" width="30" height="30"> Go to Mojav Opti Mod</a>
+  <a href="#mojav-opti"><img src="./app_mojo/src/main/assets/MojavOpti.png" align="center" width="30" height="30"  >Go to Mojav Opti Mod</a>
 </p>
 
 ## Navigation
