@@ -13,12 +13,6 @@
 MojavLauncher is a launcher, based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) and [MojoLauncher](https://github.com/MojoLauncher/MojoLauncher), that allows you to play Minecraft: Java Edition on your Android device!
 
 It can run almost every version of Minecraft, allowing you to use .jar only installers to install modloaders such as [Forge](https://files.minecraftforge.net/) and [Fabric](http://fabricmc.net/) and mods like [OptiFine](https://optifine.net).
-
-<p align="center">
-  &nbsp;·&nbsp;
-  <a href="#mojav-opti"><img src="./app_mojo/src/main/assets/MojavOpti.png" align="center" width="30" height="30">                  Go to Mojav Opti Mod</a>
-</p>
-
 ## Navigation
 - [Introduction](#introduction)
 - [Getting MojavLauncher](#getting-mojavlauncher)
