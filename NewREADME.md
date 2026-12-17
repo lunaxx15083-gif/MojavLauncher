@@ -15,9 +15,8 @@ MojavLauncher is a launcher, based on [PojavLauncher](https://github.com/PojavLa
 It can run almost every version of Minecraft, allowing you to use .jar only installers to install modloaders such as [Forge](https://files.minecraftforge.net/) and [Fabric](http://fabricmc.net/) and mods like [OptiFine](https://optifine.net).
 
 <p align="center">
-  <a href="#getting-mojavlauncher">⬇ Go to launcher builds</a>
   &nbsp;·&nbsp;
-  <a href="#mojav-opti">⬇ Go to Mojav Opti</a>
+  <a href="#mojav-opti"><img src="./app_mojo/src/main/assets/Mojav.png" align="left" width="15" height="15">Go to Mojav Opti Mod</a>
 </p>
 
 ## Navigation
