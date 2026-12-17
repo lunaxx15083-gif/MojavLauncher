@@ -1,122 +1,92 @@
-<div align="center">
-  <img src="./app_mojo/src/main/assets/Mojav.png" width="150" alt="MojavLauncher logo">
-  <h1>MojavLauncher</h1>
-  <p><strong>Run Minecraft: Java Edition on Android</strong></p>
-  <p><a href="./README_RU.md">Русский</a> · <a href="./README.md">English</a></p>
-  <p>
-    <a href="PASTE_MOJAVLAUNCHER_BUILDS_URL"><img alt="Download MojavLauncher" src="https://img.shields.io/badge/Download-MojavLauncher-2ea44f?style=for-the-badge"></a>
-    <a href="PASTE_MOJAV_OPTI_URL"><img alt="Mojav Opti" src="https://img.shields.io/badge/Mod-Mojav%20Opti-2878d0?style=for-the-badge"></a>
-  </p>
-</div>
+<a id="top"></a>
 
----
+<H1 align="center">MojavLauncher</H1>
 
-## About
+<a href="./README_RU.md">Readme на русском</a>
 
-**MojavLauncher** is a launcher for Minecraft: Java Edition on Android. The project is based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) and [MojoLauncher](https://github.com/MojoLauncher/MojoLauncher).
+<img src="./app_mojo/src/main/assets/Mojav.png" align="left" width="150" height="150" alt="MojavLauncher logo">
 
-It supports a wide range of Minecraft versions and modding through loaders such as [Fabric](https://fabricmc.net/) and [Forge](https://files.minecraftforge.net/).
+[![Android CI](https://github.com/MojoLauncher/MojoLauncher/workflows/Android%20CI/badge.svg)](https://github.com/MojoLauncher/MojoLauncher/actions)
+[![GitHub commit activity](https://img.shields.io/github/commit-activity/m/MojoLauncher/MojoLauncher)](https://github.com/MojoLauncher/MojoLauncher/actions)
+[![Discord](https://img.shields.io/discord/1365346109131722753.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/VHdwQFsaGX)
 
-## Contents
+MojavLauncher is a launcher, based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) and [MojoLauncher](https://github.com/MojoLauncher/MojoLauncher), that allows you to play Minecraft: Java Edition on your Android device!
 
-- [Features](#features)
-- [Download](#download)
-- [Build from source](#build-from-source)
-- [Roadmap](#roadmap)
-- [Known issues](#known-issues)
-- [License](#license)
-- [Contributing](#contributing)
-- [Acknowledgements](#acknowledgements)
+It can run almost every version of Minecraft, allowing you to use .jar only installers to install modloaders such as [Forge](https://files.minecraftforge.net/) and [Fabric](http://fabricmc.net/) and mods like [OptiFine](https://optifine.net).
+
+<p align="center">
+  <a href="#getting-mojavlauncher">⬇ Go to launcher builds</a>
+  &nbsp;·&nbsp;
+  <a href="#mojav-opti">⬇ Go to Mojav Opti</a>
+</p>
+
+## Navigation
+- [Introduction](#introduction)
+- [Getting MojavLauncher](#getting-mojavlauncher)
+- [Building](#building)
+- [Current roadmap](#current-roadmap)
+- [Known Issues](#known-issues)
 - [Mojav Opti](#mojav-opti)
 
-## Features
+## Introduction
+* MojavLauncher is a Minecraft: Java Edition launcher for Android based on [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher)
+* This launcher can launch almost all available Minecraft versions ranging from rd-132211 to 26.x snapshots (including Combat Test versions).
+* Modding via Forge and Fabric are also supported.
 
-- Run Minecraft: Java Edition on Android.
-- Support for a broad range of Minecraft versions; compatibility depends on the game version, device and graphics renderer.
-- Modding support through Fabric and Forge.
-- Mod and modpack installation using supported formats.
+## Getting MojavLauncher
 
-## Download
+You can get MojavLauncher via four methods:
 
-1. **Stable builds:** [open the downloads page](PASTE_MOJAVLAUNCHER_BUILDS_URL).
-2. **Development builds:** [open GitHub Actions](PASTE_GITHUB_ACTIONS_URL).
-3. **Build it yourself:** follow the instructions below.
+1. You can get the prebuilt app from the [releases section](http://github.com/mojolauncher/mojolauncher/releases).
 
-> Back up your game profiles and worlds before installing development builds.
+2. You can get it from Google Play by clicking on this badge:
+[![Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=git.artdeell.mjlaunch)
 
-## Build from source
+3. You can get early builds from [Github Actions](http://github.com/mojolauncher/mojolauncher/actions).
 
-Run the command from the repository root.
+4. You can [build](#building) from source.
 
-Linux / macOS:
-
-```bash
+## Building
+* Build the launcher (it will automatically download all required components)
+```
 ./gradlew :app_mojo:assembleDebug
 ```
+If you are building on Windows:
+* Replace `./gradlew` with `.\gradlew.bat`
+* Make sure `mojoexec`, `sdl`, `glfw` are symlinked into `app_mojo/src/main/jni/`
 
-Windows (CMD or PowerShell):
+## Current roadmap
+- [x] Instance system in favor of profiles
+- [x] Out-of-the box 1.21.5 support
+- [x] mrpack/CurseForge zip import
+- [x] LTW: enable compute shader/image extensions
+- [ ] LTW: resolve issues with Create
+- [ ] LTW: switch to a color-renderable format for framebuffers
+- [ ] Modpack/mod management tool
+- [ ] MMC-compatible instance import
+- [ ] Vintage Story support
+- [ ] Implement common native library standard
 
-```bat
-.\gradlew.bat :app_mojo:assembleDebug
-```
-
-Gradle downloads the required dependencies. Make sure the JDK and Android SDK required by the project are installed. Check the repository files for additional requirements related to native components.
-
-## Roadmap
-
-Keep this list aligned with features actually implemented in the current branch:
-
-- [ ] Improve compatibility with devices and graphics drivers.
-- [ ] Expand mod and modpack management.
-- [ ] Improve the user interface and configuration experience.
-- [ ] Expand user documentation and guides.
-
-## Known issues
-
-Launcher behavior depends on the device, Android version, GPU driver, Minecraft version and selected renderer. When reporting an issue, include the launch log, device model and Minecraft version.
-
-Report problems through the [Issues page](PASTE_ISSUES_URL).
-
-## License
-
-Project license: **GNU LGPL v3**. Before redistributing modified builds, review the license terms and the licenses of third-party components.
-
-## Contributing
-
-Bug reports, feature suggestions, documentation improvements and pull requests are welcome.
-
-Before submitting changes:
-
-1. Explain which problem the change solves.
-2. Include steps to verify it.
-3. Check that existing launch workflows still work.
-
-## Acknowledgements
-
-Thanks to the projects and libraries that make MojavLauncher possible, including [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher), [MojoLauncher](https://github.com/MojoLauncher/MojoLauncher), Fabric, Forge, OpenJDK, LWJGL, GLFW and SDL, and to everyone in the community.
+## Known Issues
+- Some physical mice may have very slow mouse speed
+- On Holy GL4ES, large texture atlases may be distorted (resulting in stretched/blocky textures in modpacks)
+- Probably more, that's why we have a bug tracker ;)
 
 ---
 
 ## Mojav Opti
 
-<div align="center">
-  <img src="./app_mojo/src/main/assets/MojavOpti.png" width="128" alt="Mojav Opti logo">
-  <h3>Mojav Opti — Minecraft optimization</h3>
-</div>
+<p align="center">
+  <img src="./app_mojo/src/main/assets/MojavOpti.png" width="150" height="150" alt="Mojav Opti logo">
+</p>
 
-**Mojav Opti** is a client-side Fabric addon for Minecraft: Java Edition. It is designed as a companion mod for performance configuration and Sodium integration.
+**Mojav Opti** is an optimization mod for Minecraft: Java Edition, created for players who want to improve performance and configure supported optimization mods from one place.
 
-- Performance profiles and optimization settings.
-- CPU and background-task budget settings.
-- Memory monitoring and particle limiting.
-- Sodium settings integration.
-- Detection of installed mods and a compatibility status overview. Detection does not mean every third-party setting can already be changed; dedicated adapters are required for each supported mod.
+The project is being developed alongside MojavLauncher, but it is a separate Minecraft mod. Compatibility and available settings depend on the installed Minecraft version and other mods.
 
-**Requirements:** Minecraft 1.21.11, Fabric Loader, Fabric API, Java 21 and a compatible Sodium version.
+- **Download the mod:** [PASTE_MOJAV_OPTI_RELEASES_LINK](PASTE_MOJAV_OPTI_RELEASES_LINK)
+- **Mojav Opti source code:** [PASTE_MOJAV_OPTI_REPOSITORY_LINK](PASTE_MOJAV_OPTI_REPOSITORY_LINK)
 
-- **Download Mojav Opti:** [paste release or JAR link](PASTE_MOJAV_OPTI_RELEASE_URL).
-- **Source code:** [open the Mojav Opti repository](PASTE_MOJAV_OPTI_REPOSITORY_URL).
-
-<div align="center">
-  <sub>Made by the Mojav team. Thank you for using our projects!</sub>
-</div>
+<p align="center">
+  <a href="#top">⬆ Back to top</a>
+</p>
