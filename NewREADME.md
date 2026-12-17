@@ -70,7 +70,7 @@ If you are building on Windows:
 ## Mojav Opti
 
 <p align="center">
-  <img src="./app_mojo/src/main/assets/MojavOpti.png" width="150" height="150" alt="Mojav Opti logo">
+  <img src="./app_mojo/src/main/assets/MojavOpti.png" width="150" height="150" alt="Mojav Opti Mod logo">
 </p>
 
 **Mojav Opti** is an optimization mod for Minecraft: Java Edition, created for players who want to improve performance and configure supported optimization mods from one place.
@@ -78,8 +78,3 @@ If you are building on Windows:
 The project is being developed alongside MojavLauncher, but it is a separate Minecraft mod. Compatibility and available settings depend on the installed Minecraft version and other mods.
 
 - **Download the mod:** [PASTE_MOJAV_OPTI_RELEASES_LINK](PASTE_MOJAV_OPTI_RELEASES_LINK)
-- **Mojav Opti source code:** [PASTE_MOJAV_OPTI_REPOSITORY_LINK](PASTE_MOJAV_OPTI_REPOSITORY_LINK)
-
-<p align="center">
-  <a href="#top">⬆ Back to top</a>
-</p>
